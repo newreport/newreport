@@ -1,13 +1,14 @@
-<div align="left">
-  
 ### 🧰 Tech Stack | 技术栈
+
 **Frontend · 前端**
+
 <p>
   <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" />
   <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=000" />
 </p>
 
 **Languages · 开发语言**
+
 <p>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=000" />
   <img alt="C Sharp" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" />
@@ -18,6 +19,7 @@
 </p>
 
 **Infrastructure & Tools · 基础设施与工具**
+
 <p>
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
@@ -28,16 +30,14 @@
 </p>
 
 ### 📊 GitHub at a glance | 数据一览
+
 > 💬 **最受欢迎的编程语言：英语和汉语。** **The most popular programming languages: English and Chinese.**
+
 <p align="center">
-  <img src="assets/stats.svg" width="420" alt="GitHub statistics card" />
-  <img src="assets/languages.svg" width="420" alt="Most used languages card" />
+  <img src="https://raw.githubusercontent.com/newreport/newreport/main/assets/stats.svg" width="420" alt="GitHub statistics card" />
+  <img src="https://raw.githubusercontent.com/newreport/newreport/main/assets/languages.svg" width="420" alt="Most used languages card" />
 </p>
 
 <p align="center">
-  <img src="assets/repositories.svg" width="880" alt="All public repositories card" />
-</p>
-
-<p align="center">
-  <sub>Every card is rebuilt daily from the GitHub API across all public repositories. Language bytes exclude this profile repo itself.</sub>
+  <img src="https://raw.githubusercontent.com/newreport/newreport/main/assets/repositories.svg" width="880" alt="All public repositories card" />
 </p>
