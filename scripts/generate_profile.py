@@ -303,16 +303,17 @@ def fetch_contributions() -> int | None:
       user(login: $login) {
         contributionsCollection {
           contributionCalendar { totalContributions }
+          restrictedContributionsCount
         }
       }
     }
     """
     try:
         data = graphql(query, {"login": LOGIN})
-        total = data["user"]["contributionsCollection"]["contributionCalendar"][
-            "totalContributions"
-        ]
-        return int(total)
+        collection = data["user"]["contributionsCollection"]
+        total = int(collection["contributionCalendar"]["totalContributions"])
+        restricted = int(collection.get("restrictedContributionsCount") or 0)
+        return max(0, total - restricted)
     except (GitHubError, KeyError, TypeError) as exc:
         print(f"warning: contribution calendar unavailable: {exc}", file=sys.stderr)
         return None
@@ -407,7 +408,13 @@ def collect_profile() -> Profile:
             f"{repo.language or '—':<12} ★{repo.stars}"
         )
 
-    repositories.sort(key=lambda repo: (-repo.stars, -repo.updated.timestamp()))
+    repositories.sort(
+        key=lambda repo: (
+            repo.name.lower() == LOGIN.lower(),
+            -repo.stars,
+            -repo.updated.timestamp(),
+        )
+    )
 
     return Profile(
         login=str(user.get("login") or LOGIN),
@@ -471,7 +478,7 @@ def render_stats(profile: Profile, now: datetime) -> str:
         (
             166,
             188,
-            "Contributions · 1y",
+            "Public contrib. · 1y",
             fmt_int(profile.contributions) if profile.contributions is not None else "—",
             ORANGE,
         ),
