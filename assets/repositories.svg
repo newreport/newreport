@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="394" viewBox="0 0 900 394" role="img" aria-labelledby="title desc">
+<title id="title">newreport public repositories</title>
+<desc id="desc">All 12 public repositories with primary language, stars and last update.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0d1117"/>
+<stop offset="1" stop-color="#11161d"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3fb950"/>
+<stop offset="1" stop-color="#39c5cf"/>
+</linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="393" rx="16" fill="url(#bg)" stroke="#30363d" stroke-width="1"/>
+<rect x="24" y="22" width="4" height="22" rx="2" fill="url(#accent)"/>
+<text x="40" y="39" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3" text-anchor="start">Public Repositories</text>
+<text x="876" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#6e7681" text-anchor="end" letter-spacing="1.1">12 REPOS · REFRESHED DAILY</text>
+<circle cx="28" cy="80" r="4" fill="#3572a5"/>
+<text x="38" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">vtbai</text>
+<text x="38" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Python · ★ 112 · updated 4mo ago</text>
+<rect x="24" y="114" width="416" height="1" fill="#21262d"/>
+<circle cx="28" cy="126" r="4" fill="#00add8"/>
+<text x="38" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">short_url</text>
+<text x="38" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Go · ★ 0 · updated today</text>
+<rect x="380" y="117" width="60" height="17" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+<text x="410" y="129" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="7.5" font-weight="400" fill="#6e7681" text-anchor="middle" letter-spacing="0.7">ARCHIVED</text>
+<rect x="24" y="160" width="416" height="1" fill="#21262d"/>
+<circle cx="28" cy="172" r="4" fill="#8b949e"/>
+<text x="38" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">newreport</text>
+<text x="38" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">no language · ★ 0 · updated today</text>
+<rect x="24" y="206" width="416" height="1" fill="#21262d"/>
+<circle cx="28" cy="218" r="4" fill="#00add8"/>
+<text x="38" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">LumaShare</text>
+<text x="38" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Go · ★ 0 · updated today</text>
+<rect x="24" y="252" width="416" height="1" fill="#21262d"/>
+<circle cx="28" cy="264" r="4" fill="#8b949e"/>
+<text x="38" y="268" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">Shana</text>
+<text x="38" y="284" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">no language · ★ 0 · updated 4mo ago</text>
+<rect x="24" y="298" width="416" height="1" fill="#21262d"/>
+<circle cx="28" cy="310" r="4" fill="#8b949e"/>
+<text x="38" y="314" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">ChatGPT-On-CS</text>
+<text x="38" y="330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">no language · ★ 0 · updated 5mo ago</text>
+<rect x="402" y="301" width="38" height="17" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+<text x="421" y="313" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="7.5" font-weight="400" fill="#6e7681" text-anchor="middle" letter-spacing="0.7">FORK</text>
+<circle cx="464" cy="80" r="4" fill="#8b949e"/>
+<text x="474" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">code2</text>
+<text x="474" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">no language · ★ 0 · updated 1y ago</text>
+<rect x="460" y="114" width="416" height="1" fill="#21262d"/>
+<circle cx="464" cy="126" r="4" fill="#f1e05a"/>
+<text x="474" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">newreport.github.io</text>
+<text x="474" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">JavaScript · ★ 0 · updated 1y ago</text>
+<rect x="460" y="160" width="416" height="1" fill="#21262d"/>
+<circle cx="464" cy="172" r="4" fill="#663399"/>
+<text x="474" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">home</text>
+<text x="474" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">CSS · ★ 0 · updated 2y ago</text>
+<rect x="460" y="206" width="416" height="1" fill="#21262d"/>
+<circle cx="464" cy="218" r="4" fill="#178600"/>
+<text x="474" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">CommonHelper</text>
+<text x="474" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">C# · ★ 0 · updated 3y ago</text>
+<rect x="460" y="252" width="416" height="1" fill="#21262d"/>
+<circle cx="464" cy="264" r="4" fill="#178600"/>
+<text x="474" y="268" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">test</text>
+<text x="474" y="284" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">C# · ★ 0 · updated 3y ago</text>
+<rect x="460" y="298" width="416" height="1" fill="#21262d"/>
+<circle cx="464" cy="310" r="4" fill="#178600"/>
+<text x="474" y="314" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">api_upload</text>
+<text x="474" y="330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">C# · ★ 0 · updated 3y ago</text>
+<rect x="816" y="301" width="60" height="17" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+<text x="846" y="313" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="7.5" font-weight="400" fill="#6e7681" text-anchor="middle" letter-spacing="0.7">ARCHIVED</text>
+<rect x="24" y="356" width="852" height="1" fill="#21262d"/>
+<text x="24" y="379" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#6e7681" text-anchor="start">Every public repository, including forks and empty repos.</text>
+<text x="876" y="379" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" fill="#6e7681" text-anchor="end">GitHub REST API · 2026-11-30</text>
+</svg>
