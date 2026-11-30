@@ -673,7 +673,6 @@ def render_repositories(profile: Profile, now: datetime) -> str:
 
 def render_banner(profile: Profile, now: datetime) -> str:
     width, height = 1000, 260
-    top_repo = profile.top_repo
     stars = profile.total_stars
     repo_count = profile.public_repos
     since = profile.created.year
@@ -705,23 +704,18 @@ def render_banner(profile: Profile, now: datetime) -> str:
         rect(1, 1, width - 2, height - 2, rx=18, fill="url(#grid)"),
         f'<circle cx="120" cy="30" r="230" fill="url(#glowBlue)"/>',
         f'<circle cx="820" cy="250" r="220" fill="url(#glowPurple)"/>',
-        # Left side
+        # Left side: no name, no role blurb — the tech stack and cards carry
+        # the content. A large code mark keeps the banner graphic.
         text(56, 76, "// HELLO, WORLD", size=11, fill=CYAN, family=MONO, spacing=2),
-        f'<text x="54" y="128" font-family="{SANS}" font-size="48" font-weight="800" '
-        f'fill="url(#name)" letter-spacing="-1">newreport</text>',
         text(
-            56,
-            160,
-            "Full-stack engineer · Go / TypeScript / Python / Rust",
-            size=16,
-            fill="#c9d1d9",
-        ),
-        text(
-            56,
-            186,
-            "全栈工程师 · 喜欢把复杂的事情做简单",
-            size=13,
-            fill=MUTED,
+            54,
+            176,
+            "</>",
+            size=86,
+            weight=800,
+            fill="url(#name)",
+            family=MONO,
+            spacing=-2,
         ),
     ]
 
@@ -756,28 +750,27 @@ def render_banner(profile: Profile, now: datetime) -> str:
             f'<circle cx="630" cy="60" r="4" fill="{RED}"/>',
             f'<circle cx="644" cy="60" r="4" fill="{YELLOW}"/>',
             f'<circle cx="658" cy="60" r="4" fill="{GREEN}"/>',
-            text(680, 64, "newreport@github: ~", size=9, fill=FAINT, family=MONO),
-            text(632, 100, "$ whoami", size=10.5, fill=GREEN, family=MONO),
-            text(632, 120, "full-stack engineer", size=10.5, fill="#c9d1d9", family=MONO),
-            text(632, 146, "$ cat stack.txt", size=10.5, fill=GREEN, family=MONO),
+            text(680, 64, "github: ~", size=9, fill=FAINT, family=MONO),
+            text(632, 100, "$ git status", size=10.5, fill=GREEN, family=MONO),
+            text(632, 120, "On branch main", size=10.5, fill="#c9d1d9", family=MONO),
             text(
                 632,
-                166,
-                "go · typescript · python · rust",
+                140,
+                "nothing to commit, working tree clean",
                 size=10.5,
-                fill="#c9d1d9",
+                fill=MUTED,
                 family=MONO,
             ),
-            text(632, 192, "$ ", size=10.5, fill=GREEN, family=MONO),
-            f'<rect x="646" y="182" width="7" height="12" fill="{CYAN}" opacity="0.85"/>',
+            text(632, 170, "$ ", size=10.5, fill=GREEN, family=MONO),
+            f'<rect x="646" y="160" width="7" height="12" fill="{CYAN}" opacity="0.85"/>',
         ]
     )
 
     description = (
-        f"{profile.login} — {repo_count} public repos, {stars} stars, "
-        f"{profile.language_count} languages; top repo {top_repo.name if top_repo else 'none'}."
+        f"{repo_count} public repos, {stars} stars, "
+        f"{profile.language_count} languages."
     )
-    return svg_document(width, height, f"{profile.login} profile banner", description, body)
+    return svg_document(width, height, "GitHub profile banner", description, body)
 
 
 # ---------------------------------------------------------------------------

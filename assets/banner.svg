@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
-<title id="title">newreport profile banner</title>
-<desc id="desc">newreport — 12 public repos, 112 stars, 15 languages; top repo vtbai.</desc>
+<title id="title">GitHub profile banner</title>
+<desc id="desc">12 public repos, 112 stars, 15 languages.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#0b1220"/>
@@ -28,9 +28,7 @@
 <circle cx="120" cy="30" r="230" fill="url(#glowBlue)"/>
 <circle cx="820" cy="250" r="220" fill="url(#glowPurple)"/>
 <text x="56" y="76" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#39c5cf" text-anchor="start" letter-spacing="2">// HELLO, WORLD</text>
-<text x="54" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="url(#name)" letter-spacing="-1">newreport</text>
-<text x="56" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c9d1d9" text-anchor="start">Full-stack engineer · Go / TypeScript / Python / Rust</text>
-<text x="56" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start">全栈工程师 · 喜欢把复杂的事情做简单</text>
+<text x="54" y="176" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="86" font-weight="800" fill="url(#name)" text-anchor="start" letter-spacing="-2">&lt;/&gt;</text>
 <rect x="56" y="208" width="126" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
 <text x="119" y="226" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#c9d1d9" text-anchor="middle">12 public repos</text>
 <rect x="192" y="208" width="90" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -43,11 +41,10 @@
 <circle cx="630" cy="60" r="4" fill="#ff7b72"/>
 <circle cx="644" cy="60" r="4" fill="#d29922"/>
 <circle cx="658" cy="60" r="4" fill="#3fb950"/>
-<text x="680" y="64" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" fill="#6e7681" text-anchor="start">newreport@github: ~</text>
-<text x="632" y="100" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#3fb950" text-anchor="start">$ whoami</text>
-<text x="632" y="120" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#c9d1d9" text-anchor="start">full-stack engineer</text>
-<text x="632" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#3fb950" text-anchor="start">$ cat stack.txt</text>
-<text x="632" y="166" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#c9d1d9" text-anchor="start">go · typescript · python · rust</text>
-<text x="632" y="192" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#3fb950" text-anchor="start">$ </text>
-<rect x="646" y="182" width="7" height="12" fill="#39c5cf" opacity="0.85"/>
+<text x="680" y="64" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" fill="#6e7681" text-anchor="start">github: ~</text>
+<text x="632" y="100" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#3fb950" text-anchor="start">$ git status</text>
+<text x="632" y="120" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#c9d1d9" text-anchor="start">On branch main</text>
+<text x="632" y="140" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">nothing to commit, working tree clean</text>
+<text x="632" y="170" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#3fb950" text-anchor="start">$ </text>
+<rect x="646" y="160" width="7" height="12" fill="#39c5cf" opacity="0.85"/>
 </svg>
