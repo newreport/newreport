@@ -27,6 +27,7 @@
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" />
   <img alt="HCIE Cloud" src="https://img.shields.io/badge/HCIE%20Cloud-CF0A2C?style=flat-square&amp;logo=huawei&amp;logoColor=white" />
   <img alt="RHCE" src="https://img.shields.io/badge/RHCE-EE0000?style=flat-square&amp;logo=redhat&amp;logoColor=white" />
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" />
 </p>
 
 ### 📊 GitHub at a glance | 数据一览
