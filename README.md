@@ -1,21 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="GitHub profile banner" width="100%" />
-
-<br/>
-
-[![Profile cards](https://github.com/newreport/newreport/actions/workflows/profile.yml/badge.svg)](https://github.com/newreport/newreport/actions/workflows/profile.yml)
-
-</div>
-
-> 💬 **The most popular programming languages: English and Chinese.**
->
-> **最受欢迎的编程语言：英语和汉语。**
-
 ### 🧰 Tech Stack | 技术栈
+**Frontend · 前端**
+<p>
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=000" />
+</p>
 
-**Languages · 语言**
-
+**Languages · 开发语言**
 <p>
   <img alt="Rust" src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&amp;logo=rust&amp;logoColor=white" />
   <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" />
@@ -25,14 +17,10 @@
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=000" />
 </p>
 
-**Frontend · 前端**
 
-<p>
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=000" />
-</p>
 
 **Infrastructure & Tools · 基础设施与工具**
+> 💬 **最受欢迎的编程语言：英语和汉语。** **The most popular programming languages: English and Chinese.**
 
 <p>
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
