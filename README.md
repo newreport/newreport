@@ -57,7 +57,6 @@ Full-stack engineer building **local-first tools** and **AI-powered live streami
 
 <p align="center">
   <img src="assets/stats.svg" width="420" alt="GitHub statistics card" />
-  &nbsp;
   <img src="assets/languages.svg" width="420" alt="Most used languages card" />
 </p>
 
@@ -66,7 +65,7 @@ Full-stack engineer building **local-first tools** and **AI-powered live streami
 </p>
 
 <p align="center">
-  <sub>Every card is rebuilt daily from the GitHub API across all public repositories.</sub>
+  <sub>Every card is rebuilt daily from the GitHub API across all public repositories. Language bytes exclude this profile repo itself.</sub>
 </p>
 
 ### 🚀 Featured | 精选项目
