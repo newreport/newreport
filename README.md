@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 ### 🧰 Tech Stack | 技术栈
 **Frontend · 前端**
@@ -19,9 +19,6 @@
 
 
 
-**Infrastructure & Tools · 基础设施与工具**
-> 💬 **最受欢迎的编程语言：英语和汉语。** **The most popular programming languages: English and Chinese.**
-
 <p>
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
@@ -32,6 +29,9 @@
 </p>
 
 ### 📊 GitHub at a glance | 数据一览
+
+**Infrastructure & Tools · 基础设施与工具**
+> 💬 **最受欢迎的编程语言：英语和汉语。** **The most popular programming languages: English and Chinese.**
 
 <p align="center">
   <img src="assets/stats.svg" width="420" alt="GitHub statistics card" />
