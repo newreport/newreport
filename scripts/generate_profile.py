@@ -390,7 +390,11 @@ def collect_profile() -> Profile:
             is_archived=bool(raw.get("archived")),
             updated=parse_time(str(raw["updated_at"])).astimezone(timezone.utc),
         )
-        if not repo.is_fork:
+        # The profile repository only holds this README and its automation.
+        # Counting the generator's own bytes would make the language chart
+        # measure itself, so keep it in the repository list but out of the
+        # language mix.
+        if repo.name.lower() != LOGIN.lower() and not repo.is_fork:
             try:
                 repo.languages = fetch_languages(repo.name)
             except GitHubError as exc:
