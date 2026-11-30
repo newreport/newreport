@@ -17,8 +17,7 @@
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=000" />
 </p>
 
-
-
+**Infrastructure & Tools · 基础设施与工具**
 <p>
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
@@ -29,10 +28,7 @@
 </p>
 
 ### 📊 GitHub at a glance | 数据一览
-
-**Infrastructure & Tools · 基础设施与工具**
 > 💬 **最受欢迎的编程语言：英语和汉语。** **The most popular programming languages: English and Chinese.**
-
 <p align="center">
   <img src="assets/stats.svg" width="420" alt="GitHub statistics card" />
   <img src="assets/languages.svg" width="420" alt="Most used languages card" />
