@@ -14,7 +14,8 @@ Full-stack engineer building **local-first tools** and **AI-powered live streami
 
 我是一名全栈工程师，喜欢用 Go、TypeScript、Python 和 Vue 做简单可靠的产品，最近在做局域网文件共享和 AI 直播相关的东西。
 
-> 💬 **The most popular programming languages: English and Chinese.**<br/>
+> 💬 **The most popular programming languages: English and Chinese.**
+>
 > **最受欢迎的编程语言：英语和汉语。**
 
 - 🔭 Currently building **[LumaShare](https://github.com/newreport/LumaShare)** — local-first file sharing over HTTP, WebDAV, FTP and SMB.
@@ -77,8 +78,6 @@ Full-stack engineer building **local-first tools** and **AI-powered live streami
 | **[newreport.github.io](https://github.com/newreport/newreport.github.io)** | My Hexo-powered blog | `JavaScript` |
 
 ### ⚙️ Always fresh | 自动更新
-
-[![Profile cards](https://github.com/newreport/newreport/actions/workflows/profile.yml/badge.svg)](https://github.com/newreport/newreport/actions/workflows/profile.yml)
 
 Every day at **03:17 UTC / 11:17 Beijing**, [this workflow](.github/workflows/profile.yml) runs:
 
